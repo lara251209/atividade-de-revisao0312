@@ -5,7 +5,7 @@
 }
 header{
     width: 80rem;
-    height: 5rem;
+    height: 3rem;
     background-color: rgba(64, 64, 116, 0.792);
     display: flex;
     justify-content: space-between;
@@ -42,9 +42,31 @@ height: 250px;
 background-color: #a9a9d8;
 border-radius: 10px;
 }
+:hover.div1{
+    background-color: #555698;
+}
+:hover.div2{
+    background-color: #555698;
+}
+:hover.div3{
+    background-color: #555698;
+}
+
 main{
     display: flex;
     justify-content: space-between;
     padding-left: 2rem;
     padding-right: 2rem;
+    margin-bottom: 32px;
+
+}
+
+footer{
+    width: 80rem;
+    height: 2rem;
+    background-color: rgba(64, 64, 116, 0.792);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 20px;
 }
